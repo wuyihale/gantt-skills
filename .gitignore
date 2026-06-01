@@ -1,0 +1,13 @@
+# User-specific config (generated at runtime by gantt-summary createSummary)
+summary-config.yaml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
