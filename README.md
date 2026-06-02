@@ -10,6 +10,10 @@
 | **gantt-updater** | 通过飞书妙记或会议纪要文字自动更新甘特图进度 |
 | **gantt-summary** | 创建跨项目人员资源汇总看板，按角色和负责人分组查看所有项目排期 |
 
+### 分工表模板
+
+为了让生成的甘特图更规范准确，建议研发使用标准模板填写分工方案：**[task-template.md](docs/task-template.md)**
+
 ### 工作流程
 
 ```
@@ -38,7 +42,7 @@
 **方式一：一键安装（推荐）**
 
 ```bash
-git clone https://github.com/linmf2/gantt-skills.git
+git clone https://github.com/wuyihale/gantt-skills.git
 cd gantt-skills
 
 # macOS / Linux
